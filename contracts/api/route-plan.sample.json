@@ -1,0 +1,35 @@
+{
+  "request": {
+    "scenarioSlot": "PEAK_MORNING",
+    "depot": { "lat": 10.7769, "lng": 106.7009, "windowStart": "07:00", "windowEnd": "20:00" },
+    "fleet": [
+      { "typeId": "MOTO_1", "category": "MOTORBIKE", "capacityKg": 30, "fixedCost": 50000, "costPerKm": 3000 },
+      { "typeId": "VAN_1", "category": "VAN", "capacityKg": 500, "fixedCost": 250000, "costPerKm": 8500 }
+    ],
+    "orders": [
+      {
+        "orderId": "ORD-2026-0001",
+        "lat": 10.7901,
+        "lng": 106.6822,
+        "weightKg": 12,
+        "windowStart": "08:30",
+        "windowEnd": "10:00",
+        "serviceMinutes": 10
+      }
+    ]
+  },
+  "response": {
+    "solver": "OR_TOOLS_HVRPTW",
+    "travelTimeMatrixSource": "ML_PREDICTED_WITH_OSRM_FALLBACK",
+    "routes": [
+      {
+        "vehicleId": "MOTO_1",
+        "stops": ["ORD-2026-0001"],
+        "estimatedArrival": { "ORD-2026-0001": "08:52" },
+        "waitMinutes": 0,
+        "timeWindowViolation": false
+      }
+    ],
+    "unassignedOrders": []
+  }
+}

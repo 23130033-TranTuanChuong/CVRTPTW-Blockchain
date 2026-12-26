@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "orderId": "ORD-2026-0001",
+  "sessionId": "ses_9f8a7b6c5d",
+  "stage": "DELIVERY_HANDOVER",
+  "expectedRoles": ["SENDER", "DRIVER", "RECEIVER"],
+  "issuedAt": "2026-12-26T14:00:00Z",
+  "expiresAt": "2026-12-26T14:30:00Z",
+  "nonce": "482910",
+  "fallbackStateOnTimeout": "PENDING_REVIEW"
+}

@@ -1,0 +1,26 @@
+{
+  "recordRequest": {
+    "orderId": "ORD-2026-0001",
+    "orderKey": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "podHash": "0x2222222222222222222222222222222222222222222222222222222222222222",
+    "role": "DRIVER",
+    "idempotencyKey": "pod-rec-ORD-2026-0001-v1"
+  },
+  "recordResponse": {
+    "status": "SUBMITTED",
+    "txHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "blockNumber": null,
+    "orderKey": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "podHash": "0x2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "verifyRequest": {
+    "orderKey": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "candidateHash": "0x2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "verifyResponse": {
+    "matches": true,
+    "onChainPodHash": "0x2222222222222222222222222222222222222222222222222222222222222222",
+    "confirmationsMask": 7,
+    "disputed": false
+  }
+}

@@ -1,0 +1,39 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Blockchain (Hardhat / Foundry)
+blockchain/cache/
+blockchain/artifacts/
+blockchain/typechain-types/
+blockchain/out/
+blockchain/broadcast/
+
+# Python / AI service
+ai_service/.venv/
+ai_service/venv/
+ai_service/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Java / Spring Boot
+backend/target/
+backend/.gradle/
+backend/.idea/
+*.class
+*.jar
+*.war
+
+# Secrets & local env
+.env
+*.env.local
+*.pem
+*.key
+!.env.example
+!*.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
