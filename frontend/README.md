@@ -1,10 +1,10 @@
 # CVRPTW Frontend Prototype
 
-React + Vite page to display route plans returned by the AI service.
+React + Vite page to display route plans returned by the Spring Boot backend.
 
 ## Run
 
-Start AI service first on port `8000` (see `ai_service/README.md`).
+Start the AI service on port `8000` (see `ai_service/README.md`) and the Spring Boot backend on port `8080` (see `backend/README.md`).
 
 ```powershell
 cd frontend
@@ -14,7 +14,7 @@ npm run dev
 
 Open `http://localhost:5173`.
 
-Dev server proxies `/api` to `http://localhost:8000` (see `vite.config.ts`).
+Dev server proxies `/api` to `http://localhost:8080` (see `vite.config.ts`).
 
 Build check:
 
@@ -40,7 +40,7 @@ npm run build
   - Traffic hour is auto-derived from order delivery windows (median of window midpoints); no manual time-slot selector
   - Add/remove orders; edit latitude, longitude, weight, service time, and time windows
   - Click **Chọn vị trí trên bản đồ**, then click the map to set an order location
-- Calls AI service directly through Vite proxy. In final app, React should call Spring Boot, and Spring Boot calls the AI service.
-- If backend endpoint differs, change the fetch URL in `src/App.tsx` or adjust the Vite proxy.
+- Calls `POST /api/v1/routes/optimize` through Vite proxy; Spring Boot forwards the request to the AI service.
+- If backend endpoint differs, change the fetch URL in `src/api.ts` or adjust the Vite proxy.
 - OSRM geometry is optional in the response; UI handles missing geometry.
 - No auth or persistence yet. Editing the request clears the previous result until optimization runs again.
