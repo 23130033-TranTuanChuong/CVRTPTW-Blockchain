@@ -1,0 +1,121 @@
+{
+  "scenarioSlot": "AUTO",
+  "plannedDate": "2026-12-29",
+  "safetyBufferPercent": 5.0,
+  "depot": {
+    "lat": 10.7769,
+    "lng": 106.7009,
+    "windowStart": "07:00",
+    "windowEnd": "20:00"
+  },
+  "fleet": [
+    {
+      "typeId": "MOTO_1",
+      "category": "MOTORBIKE",
+      "capacityKg": 30,
+      "fixedCost": 50000,
+      "costPerKm": 3000,
+      "count": 2
+    },
+    {
+      "typeId": "VAN_1",
+      "category": "VAN",
+      "capacityKg": 500,
+      "fixedCost": 250000,
+      "costPerKm": 8500,
+      "count": 1
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ORD-HARD-0001",
+      "lat": 10.7901,
+      "lng": 106.6822,
+      "weightKg": 12,
+      "windowStart": "08:00",
+      "windowEnd": "09:00",
+      "serviceMinutes": 8
+    },
+    {
+      "orderId": "ORD-HARD-0002",
+      "lat": 10.7620,
+      "lng": 106.7085,
+      "weightKg": 98,
+      "windowStart": "07:30",
+      "windowEnd": "08:45",
+      "serviceMinutes": 10
+    },
+    {
+      "orderId": "ORD-HARD-0003",
+      "lat": 10.7505,
+      "lng": 106.6500,
+      "weightKg": 20,
+      "windowStart": "08:30",
+      "windowEnd": "10:00",
+      "serviceMinutes": 5
+    },
+    {
+      "orderId": "ORD-HARD-0004",
+      "lat": 10.8012,
+      "lng": 106.6520,
+      "weightKg": 85,
+      "windowStart": "09:00",
+      "windowEnd": "10:30",
+      "serviceMinutes": 12
+    },
+    {
+      "orderId": "ORD-HARD-0005",
+      "lat": 10.7350,
+      "lng": 106.7050,
+      "weightKg": 14,
+      "windowStart": "09:30",
+      "windowEnd": "11:00",
+      "serviceMinutes": 6
+    },
+    {
+      "orderId": "ORD-HARD-0006",
+      "lat": 10.8100,
+      "lng": 106.7090,
+      "weightKg": 10,
+      "windowStart": "10:00",
+      "windowEnd": "11:30",
+      "serviceMinutes": 5
+    },
+    {
+      "orderId": "ORD-HARD-0007",
+      "lat": 10.7600,
+      "lng": 106.6650,
+      "weightKg": 65,
+      "windowStart": "10:30",
+      "windowEnd": "12:00",
+      "serviceMinutes": 10
+    },
+    {
+      "orderId": "ORD-HARD-0008",
+      "lat": 10.7900,
+      "lng": 106.7350,
+      "weightKg": 22,
+      "windowStart": "11:00",
+      "windowEnd": "12:30",
+      "serviceMinutes": 5
+    },
+    {
+      "orderId": "ORD-HARD-0009",
+      "lat": 10.7450,
+      "lng": 106.6800,
+      "weightKg": 18,
+      "windowStart": "11:30",
+      "windowEnd": "13:00",
+      "serviceMinutes": 6
+    },
+    {
+      "orderId": "ORD-HARD-0010",
+      "lat": 10.8200,
+      "lng": 106.6800,
+      "weightKg": 70,
+      "windowStart": "12:00",
+      "windowEnd": "14:00",
+      "serviceMinutes": 10
+    }
+  ]
+}
