@@ -1,0 +1,41 @@
+{
+  "scenarioSlot": "AUTO",
+  "plannedDate": "2026-12-29",
+  "safetyBufferPercent": 5.0,
+  "depot": {
+    "lat": 10.7769,
+    "lng": 106.7009,
+    "windowStart": "07:00",
+    "windowEnd": "20:00"
+  },
+  "fleet": [
+    {
+      "typeId": "MOTO_1",
+      "category": "MOTORBIKE",
+      "capacityKg": 30,
+      "fixedCost": 50000,
+      "costPerKm": 3000,
+      "count": 1
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ORD-EASY-0001",
+      "lat": 10.7901,
+      "lng": 106.6822,
+      "weightKg": 5,
+      "windowStart": "08:00",
+      "windowEnd": "17:00",
+      "serviceMinutes": 5
+    },
+    {
+      "orderId": "ORD-EASY-0002",
+      "lat": 10.7620,
+      "lng": 106.7085,
+      "weightKg": 8,
+      "windowStart": "08:00",
+      "windowEnd": "17:00",
+      "serviceMinutes": 5
+    }
+  ]
+}
